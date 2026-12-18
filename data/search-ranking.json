@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-17",
-  "updatedAtIso": "2026-12-17T11:11:00.394618+09:00",
+  "updatedAt": "2026-12-18",
+  "updatedAtIso": "2026-12-18T10:22:05.746093+09:00",
   "source": "네이버 뉴스·블로그·데이터랩 기준 (네이버 공식 실시간 검색순위가 아닙니다)",
   "method": "분야별 오늘자 뉴스에서 키워드 후보를 추출한 뒤, 데이터랩 검색어트렌드로 최근 상승폭이 큰 순으로 정렬했습니다.",
   "sections": [
@@ -10,83 +10,83 @@
       "items": [
         {
           "rank": 1,
-          "keyword": "아이오케이이엔엠",
-          "growthScore": 74.87,
-          "recentRatio": 91.18745,
-          "newsCount": 736,
-          "blogCount": 1694
+          "keyword": "경기대",
+          "growthScore": 48.89,
+          "recentRatio": 100,
+          "newsCount": 159370,
+          "blogCount": 361558
         },
         {
           "rank": 2,
-          "keyword": "아시아나항공",
-          "growthScore": 50.5,
-          "recentRatio": 100,
-          "newsCount": 448662,
-          "blogCount": 962325
+          "keyword": "싼타페",
+          "growthScore": 47.14,
+          "recentRatio": 58.61863,
+          "newsCount": 117861,
+          "blogCount": 1599931
         },
         {
           "rank": 3,
-          "keyword": "김설현",
-          "growthScore": 37.06,
-          "recentRatio": 52.22135,
-          "newsCount": 23500,
-          "blogCount": 24913
+          "keyword": "문화유산",
+          "growthScore": 35.33,
+          "recentRatio": 72,
+          "newsCount": 937319,
+          "blogCount": 3490010
         },
         {
           "rank": 4,
-          "keyword": "송혜교",
-          "growthScore": 18.68,
-          "recentRatio": 46.74755,
-          "newsCount": 188464,
-          "blogCount": 360679
+          "keyword": "앤트로픽",
+          "growthScore": 27.32,
+          "recentRatio": 79.41424,
+          "newsCount": 72585,
+          "blogCount": 180648
         },
         {
           "rank": 5,
-          "keyword": "해법",
-          "growthScore": 17.39,
-          "recentRatio": 57.97101,
-          "newsCount": 1296422,
-          "blogCount": 1967868
+          "keyword": "현대자동차",
+          "growthScore": 26.85,
+          "recentRatio": 77.80016,
+          "newsCount": 1478167,
+          "blogCount": 7460664
         },
         {
           "rank": 6,
-          "keyword": "페루",
-          "growthScore": 15.99,
+          "keyword": "소득공제",
+          "growthScore": 23.77,
           "recentRatio": 100,
-          "newsCount": 266329,
-          "blogCount": 658445
+          "newsCount": 214943,
+          "blogCount": 2507722
         },
         {
           "rank": 7,
-          "keyword": "어울림누리",
-          "growthScore": 14.19,
-          "recentRatio": 28.81355,
-          "newsCount": 23667,
-          "blogCount": 48241
+          "keyword": "클라우드",
+          "growthScore": 15.83,
+          "recentRatio": 84.97013,
+          "newsCount": 1597676,
+          "blogCount": 3875191
         },
         {
           "rank": 8,
-          "keyword": "색채",
-          "growthScore": 14.05,
-          "recentRatio": 28.92561,
-          "newsCount": 385109,
-          "blogCount": 2282616
+          "keyword": "건강관리",
+          "growthScore": 15.33,
+          "recentRatio": 36,
+          "newsCount": 1712554,
+          "blogCount": 67473180
         },
         {
           "rank": 9,
-          "keyword": "2027년",
-          "growthScore": 12.56,
-          "recentRatio": 80.39215,
-          "newsCount": 1293851,
-          "blogCount": 809295
+          "keyword": "연예대상",
+          "growthScore": 14.79,
+          "recentRatio": 68.30818,
+          "newsCount": 635280,
+          "blogCount": 1443053
         },
         {
           "rank": 10,
-          "keyword": "성실함",
-          "growthScore": 7.41,
-          "recentRatio": 23.45679,
-          "newsCount": 1142409,
-          "blogCount": 7118610
+          "keyword": "과학기술정보통신부",
+          "growthScore": 9.37,
+          "recentRatio": 17.94956,
+          "newsCount": 1078363,
+          "blogCount": 693313
         }
       ]
     },
@@ -96,83 +96,75 @@
       "items": [
         {
           "rank": 1,
-          "keyword": "페루",
-          "growthScore": 15.99,
-          "recentRatio": 100,
-          "newsCount": 266329,
-          "blogCount": 658445
+          "keyword": "문화유산",
+          "growthScore": 35.33,
+          "recentRatio": 72,
+          "newsCount": 937319,
+          "blogCount": 3490010
         },
         {
           "rank": 2,
-          "keyword": "어울림누리",
-          "growthScore": 14.19,
-          "recentRatio": 28.81355,
-          "newsCount": 23667,
-          "blogCount": 48241
+          "keyword": "소득공제",
+          "growthScore": 23.77,
+          "recentRatio": 100,
+          "newsCount": 214943,
+          "blogCount": 2507722
         },
         {
           "rank": 3,
-          "keyword": "성실함",
-          "growthScore": 7.41,
-          "recentRatio": 23.45679,
-          "newsCount": 1142409,
-          "blogCount": 7118610
+          "keyword": "건강관리",
+          "growthScore": 15.33,
+          "recentRatio": 36,
+          "newsCount": 1712554,
+          "blogCount": 67473180
         },
         {
           "rank": 4,
-          "keyword": "동부건설",
-          "growthScore": 3.65,
-          "recentRatio": 100,
-          "newsCount": 144344,
-          "blogCount": 411525
+          "keyword": "문화생활",
+          "growthScore": 5.85,
+          "recentRatio": 24.15094,
+          "newsCount": 781285,
+          "blogCount": 15483732
         },
         {
           "rank": 5,
-          "keyword": "고양시",
-          "growthScore": 3.59,
-          "recentRatio": 92.91479,
-          "newsCount": 1317714,
-          "blogCount": 7513082
+          "keyword": "생활체육",
+          "growthScore": 2.64,
+          "recentRatio": 16.22641,
+          "newsCount": 607212,
+          "blogCount": 3406832
         },
         {
           "rank": 6,
-          "keyword": "병아리",
-          "growthScore": 3.39,
-          "recentRatio": 88.55932,
-          "newsCount": 81606,
-          "blogCount": 1631377
+          "keyword": "문화체험",
+          "growthScore": 0.67,
+          "recentRatio": 9.33333,
+          "newsCount": 1203689,
+          "blogCount": 8265627
         },
         {
           "rank": 7,
-          "keyword": "한국어교육",
-          "growthScore": 2.75,
-          "recentRatio": 10.59322,
-          "newsCount": 324939,
-          "blogCount": 2679068
+          "keyword": "충청권",
+          "growthScore": -0.67,
+          "recentRatio": 14.66666,
+          "newsCount": 736677,
+          "blogCount": 2326201
         },
         {
           "rank": 8,
-          "keyword": "인천경제청",
-          "growthScore": 2.47,
-          "recentRatio": 87.65432,
-          "newsCount": 76742,
-          "blogCount": 31075
+          "keyword": "기반시설",
+          "growthScore": -4.0,
+          "recentRatio": 21.33333,
+          "newsCount": 1143073,
+          "blogCount": 4557710
         },
         {
           "rank": 9,
-          "keyword": "구획",
-          "growthScore": 1.14,
-          "recentRatio": 8.05471,
-          "newsCount": 112974,
-          "blogCount": 818511
-        },
-        {
-          "rank": 10,
-          "keyword": "문화생활",
-          "growthScore": 0.54,
-          "recentRatio": 4.84304,
-          "newsCount": 780907,
-          "blogCount": 15473385
+          "keyword": "생활법률",
+          "growthScore": -8.33,
+          "recentRatio": 100,
+          "newsCount": 561831,
+          "blogCount": 6008182
         }
       ]
     },
@@ -182,83 +174,83 @@
       "items": [
         {
           "rank": 1,
-          "keyword": "아이오케이이엔엠",
-          "growthScore": 74.87,
-          "recentRatio": 91.18745,
-          "newsCount": 736,
-          "blogCount": 1694
+          "keyword": "연예대상",
+          "growthScore": 14.79,
+          "recentRatio": 68.30818,
+          "newsCount": 635280,
+          "blogCount": 1443053
         },
         {
           "rank": 2,
-          "keyword": "아시아나항공",
-          "growthScore": 50.5,
-          "recentRatio": 100,
-          "newsCount": 448662,
-          "blogCount": 962325
+          "keyword": "김종민",
+          "growthScore": 8.08,
+          "recentRatio": 43.82676,
+          "newsCount": 353194,
+          "blogCount": 191676
         },
         {
           "rank": 3,
-          "keyword": "김설현",
-          "growthScore": 37.06,
-          "recentRatio": 52.22135,
-          "newsCount": 23500,
-          "blogCount": 24913
+          "keyword": "오디션",
+          "growthScore": 4.03,
+          "recentRatio": 64.91935,
+          "newsCount": 911777,
+          "blogCount": 1517635
         },
         {
           "rank": 4,
-          "keyword": "송혜교",
-          "growthScore": 18.68,
-          "recentRatio": 46.74755,
-          "newsCount": 188464,
-          "blogCount": 360679
+          "keyword": "김숙",
+          "growthScore": 3.05,
+          "recentRatio": 12.77741,
+          "newsCount": 216694,
+          "blogCount": 131118
         },
         {
           "rank": 5,
-          "keyword": "청담동",
-          "growthScore": 3.84,
-          "recentRatio": 10.67809,
-          "newsCount": 591037,
-          "blogCount": 2889174
+          "keyword": "김영희",
+          "growthScore": 2.62,
+          "recentRatio": 14.7382,
+          "newsCount": 99949,
+          "blogCount": 146828
         },
         {
           "rank": 6,
-          "keyword": "강렬하게",
-          "growthScore": 2.85,
-          "recentRatio": 4.00616,
-          "newsCount": 514214,
-          "blogCount": 7923890
+          "keyword": "온몸",
+          "growthScore": 1.01,
+          "recentRatio": 5.64516,
+          "newsCount": 524245,
+          "blogCount": 6206104
         },
         {
           "rank": 7,
-          "keyword": "천천히",
-          "growthScore": 0.99,
-          "recentRatio": 1.53419,
-          "newsCount": 594330,
-          "blogCount": 29441087
+          "keyword": "결별",
+          "growthScore": 0.11,
+          "recentRatio": 0.52385,
+          "newsCount": 410658,
+          "blogCount": 620332
         },
         {
           "rank": 8,
-          "keyword": "빛나",
-          "growthScore": 0.25,
-          "recentRatio": 2.45518,
-          "newsCount": 42814,
-          "blogCount": 1202682
+          "keyword": "셰프",
+          "growthScore": 0.08,
+          "recentRatio": 2.84854,
+          "newsCount": 744892,
+          "blogCount": 3806767
         },
         {
           "rank": 9,
-          "keyword": "파트1",
-          "growthScore": 0.11,
-          "recentRatio": 0.67214,
-          "newsCount": 371583,
-          "blogCount": 3290079
+          "keyword": "빛나",
+          "growthScore": 0.02,
+          "recentRatio": 0.09763,
+          "newsCount": 42827,
+          "blogCount": 1186221
         },
         {
           "rank": 10,
-          "keyword": "작별",
-          "growthScore": 0.02,
-          "recentRatio": 2.10444,
-          "newsCount": 239778,
-          "blogCount": 1534138
+          "keyword": "야만",
+          "growthScore": -0.0,
+          "recentRatio": 0.21203,
+          "newsCount": 107166,
+          "blogCount": 599631
         }
       ]
     },
@@ -268,83 +260,83 @@
       "items": [
         {
           "rank": 1,
-          "keyword": "2027년",
-          "growthScore": 12.56,
-          "recentRatio": 80.39215,
-          "newsCount": 1293851,
-          "blogCount": 809295
+          "keyword": "싼타페",
+          "growthScore": 47.14,
+          "recentRatio": 58.61863,
+          "newsCount": 117861,
+          "blogCount": 1599931
         },
         {
           "rank": 2,
-          "keyword": "돔구장",
-          "growthScore": 3.04,
-          "recentRatio": 7.82148,
-          "newsCount": 33761,
-          "blogCount": 111144
+          "keyword": "현대자동차",
+          "growthScore": 26.85,
+          "recentRatio": 77.80016,
+          "newsCount": 1478167,
+          "blogCount": 7460664
         },
         {
           "rank": 3,
-          "keyword": "가솔린",
-          "growthScore": 1.12,
-          "recentRatio": 7.58226,
-          "newsCount": 307566,
-          "blogCount": 2151151
+          "keyword": "픽업",
+          "growthScore": 6.04,
+          "recentRatio": 58.99772,
+          "newsCount": 285770,
+          "blogCount": 8569176
         },
         {
           "rank": 4,
-          "keyword": "하이브리드",
-          "growthScore": 0.24,
-          "recentRatio": 3.00975,
-          "newsCount": 933369,
-          "blogCount": 3983803
+          "keyword": "플래그십",
+          "growthScore": 1.44,
+          "recentRatio": 4.71806,
+          "newsCount": 524791,
+          "blogCount": 1041247
         },
         {
           "rank": 5,
-          "keyword": "주유",
-          "growthScore": 0.19,
-          "recentRatio": 4.40316,
-          "newsCount": 675404,
-          "blogCount": 3101951
+          "keyword": "이혼",
+          "growthScore": 0.91,
+          "recentRatio": 86.33257,
+          "newsCount": 1197780,
+          "blogCount": 5592621
         },
         {
           "rank": 6,
-          "keyword": "터보",
-          "growthScore": 0.15,
-          "recentRatio": 1.24006,
-          "newsCount": 305302,
-          "blogCount": 2254085
+          "keyword": "신학기",
+          "growthScore": 0.4,
+          "recentRatio": 1.03567,
+          "newsCount": 194078,
+          "blogCount": 744162
         },
         {
           "rank": 7,
-          "keyword": "소년원",
-          "growthScore": 0.09,
-          "recentRatio": 0.70233,
-          "newsCount": 53159,
-          "blogCount": 123850
+          "keyword": "경주차",
+          "growthScore": 0.23,
+          "recentRatio": 2.05011,
+          "newsCount": 19419,
+          "blogCount": 2426712
         },
         {
           "rank": 8,
-          "keyword": "1조",
-          "growthScore": 0.03,
-          "recentRatio": 1.85758,
-          "newsCount": 1881220,
-          "blogCount": 15768447
+          "keyword": "스포츠서울",
+          "growthScore": 0.09,
+          "recentRatio": 0.38223,
+          "newsCount": 890291,
+          "blogCount": 3527841
         },
         {
           "rank": 9,
-          "keyword": "세단",
-          "growthScore": -1.44,
-          "recentRatio": 10.10014,
-          "newsCount": 408994,
-          "blogCount": 2197955
+          "keyword": "스포츠동아",
+          "growthScore": 0.05,
+          "recentRatio": 0.16972,
+          "newsCount": 676113,
+          "blogCount": 260341
         },
         {
           "rank": 10,
-          "keyword": "도깨비",
-          "growthScore": -7.61,
-          "recentRatio": 87.98283,
-          "newsCount": 308907,
-          "blogCount": 1748153
+          "keyword": "중형",
+          "growthScore": 0.03,
+          "recentRatio": 0.0596,
+          "newsCount": 703508,
+          "blogCount": 3401688
         }
       ]
     },
@@ -354,83 +346,83 @@
       "items": [
         {
           "rank": 1,
-          "keyword": "해법",
-          "growthScore": 17.39,
-          "recentRatio": 57.97101,
-          "newsCount": 1296422,
-          "blogCount": 1967868
+          "keyword": "경기대",
+          "growthScore": 48.89,
+          "recentRatio": 100,
+          "newsCount": 159370,
+          "blogCount": 361558
         },
         {
           "rank": 2,
-          "keyword": "색채",
-          "growthScore": 14.05,
-          "recentRatio": 28.92561,
-          "newsCount": 385109,
-          "blogCount": 2282616
+          "keyword": "앤트로픽",
+          "growthScore": 27.32,
+          "recentRatio": 79.41424,
+          "newsCount": 72585,
+          "blogCount": 180648
         },
         {
           "rank": 3,
           "keyword": "클라우드",
-          "growthScore": 7.17,
-          "recentRatio": 95.12276,
-          "newsCount": 1596769,
-          "blogCount": 3871945
+          "growthScore": 15.83,
+          "recentRatio": 84.97013,
+          "newsCount": 1597676,
+          "blogCount": 3875191
         },
         {
           "rank": 4,
           "keyword": "과학기술정보통신부",
-          "growthScore": 5.09,
-          "recentRatio": 19.2767,
-          "newsCount": 1077775,
-          "blogCount": 692580
+          "growthScore": 9.37,
+          "recentRatio": 17.94956,
+          "newsCount": 1078363,
+          "blogCount": 693313
         },
         {
           "rank": 5,
-          "keyword": "유공",
-          "growthScore": 1.24,
-          "recentRatio": 42.14876,
-          "newsCount": 710522,
-          "blogCount": 1097207
+          "keyword": "과기정통부",
+          "growthScore": 2.02,
+          "recentRatio": 5.26759,
+          "newsCount": 357413,
+          "blogCount": 150114
         },
         {
           "rank": 6,
-          "keyword": "경기도경제과학진흥원",
-          "growthScore": 0.81,
-          "recentRatio": 7.06702,
-          "newsCount": 95401,
-          "blogCount": 78081
+          "keyword": "표창",
+          "growthScore": 1.69,
+          "recentRatio": 4.54545,
+          "newsCount": 1705840,
+          "blogCount": 1371153
         },
         {
           "rank": 7,
-          "keyword": "노동시장",
-          "growthScore": 0.07,
-          "recentRatio": 0.59721,
-          "newsCount": 472060,
-          "blogCount": 2452595
+          "keyword": "블록체인",
+          "growthScore": 0.68,
+          "recentRatio": 3.0552,
+          "newsCount": 1141383,
+          "blogCount": 1876427
         },
         {
           "rank": 8,
-          "keyword": "코워킹스페이스",
-          "growthScore": -0.05,
-          "recentRatio": 1.72239,
-          "newsCount": 15974,
-          "blogCount": 58440
+          "keyword": "마드라스체크",
+          "growthScore": 0.5,
+          "recentRatio": 1.36031,
+          "newsCount": 2590,
+          "blogCount": 4437
         },
         {
           "rank": 9,
-          "keyword": "버추얼",
-          "growthScore": -0.18,
-          "recentRatio": 6.8639,
-          "newsCount": 131752,
-          "blogCount": 210893
+          "keyword": "부총리",
+          "growthScore": 0.22,
+          "recentRatio": 2.78699,
+          "newsCount": 1710208,
+          "blogCount": 453958
         },
         {
           "rank": 10,
-          "keyword": "장관상",
-          "growthScore": -0.18,
-          "recentRatio": 3.43195,
-          "newsCount": 385064,
-          "blogCount": 1992180
+          "keyword": "유공",
+          "growthScore": 0.11,
+          "recentRatio": 0.45478,
+          "newsCount": 711105,
+          "blogCount": 1098614
         }
       ]
     }
